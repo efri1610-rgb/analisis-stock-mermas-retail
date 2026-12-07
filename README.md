@@ -9,5 +9,6 @@ Proyecto práctico de análisis de datos aplicado a logística y retail para aut
 
 ## 📊 Resultados visuales
 ![Dashboard Power BI](dashboard_powerbi.png)
-![Diagrama Base de Datos](diagrama_bd.png)
+![Diagrama Base de Datos](diagrama_bd.png.png)
+
 
